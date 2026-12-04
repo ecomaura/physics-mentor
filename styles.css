@@ -67,3 +67,9 @@ nav{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;flex-
 .card .badge{float:right;background:var(--sun);color:var(--or);font-weight:800;font-size:.8rem;border-radius:99px;padding:3px 12px}
 .step{counter-increment:s}.step:before{content:counter(s);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--or);color:#fff;font:800 1.2rem 'Baloo 2';margin-bottom:10px}
 #lb{position:fixed;inset:0;background:#000d;display:none;place-items:center;z-index:20;cursor:zoom-out}#lb.on{display:grid}#lb img{max-width:92vw;max-height:90vh;border-radius:14px}
+
+/* Courses / prepare cards */
+.ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:1.6rem;background:var(--sun);margin-bottom:12px}
+.band .card h3{color:#fff}
+nav a{white-space:nowrap}
+@media(max-width:1000px){nav a{padding:8px 10px}}
