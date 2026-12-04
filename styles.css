@@ -47,6 +47,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}foo
 .tag{font-family:'Baloo 2';font-size:1.3rem;color:var(--am)}
 .rv{opacity:0;transform:translateY(24px);transition:.7s}.rv.in{opacity:1;transform:none}
 @media(max-width:820px){.hero .w,.split{grid-template-columns:1fr}#mb{display:block}
+.hero:before{width:520px;height:520px;top:auto;bottom:-220px;right:-200px}.hero h1{color:var(--ink)}.hero em{color:#C2410C}
 nav{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;flex-direction:column;padding:14px;border-bottom:1px solid #e3edf5}nav.open{display:flex}.sec{padding:56px 0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.rv{opacity:1;transform:none}}
 
