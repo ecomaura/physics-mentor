@@ -6,7 +6,7 @@ const co=new IntersectionObserver(e=>e.forEach(x=>{if(!x.isIntersecting)return;c
 (function f(n){const p=Math.min((n-s)/1200,1);x.target.textContent=Math.round(t*p).toLocaleString()+(x.target.dataset.s||'');p<1&&requestAnimationFrame(f)})(s)}));
 $$('[data-n]').forEach(e=>co.observe(e));
 $('#enq')?.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
-const m=`Name: ${f.get('n')}\nPhone: ${f.get('p')}\nEmail: ${f.get('e')}\nClass: ${f.get('c')}\nSchool: ${f.get('sc')||'-'}\nExam: ${f.get('x')}\nService: ${f.get('s')}\nMessage: ${f.get('m')}`;
+const m=`Name: ${f.get('n')}\nPhone: ${f.get('p')}\nEmail: ${f.get('e')}\nClass: ${f.get('c')}\nSchool: ${f.get('sc')||'-'}\nExam: ${f.get('x')}\nMessage: ${f.get('m')}`;
 $('#ok').textContent='Thanks '+f.get('n')+'! Opening WhatsApp so you can send your enquiry.';
 window.open('https://wa.me/918452867618?text='+encodeURIComponent(m),'_blank')});
 // gallery: reads images/gallery.json (list of file names); falls back to placeholders
