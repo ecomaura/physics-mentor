@@ -7,7 +7,7 @@ a{color:inherit}img{max-width:100%}
 :focus-visible{outline:3px solid var(--sky);outline-offset:3px}
 .w{max-width:1120px;margin:auto;padding:0 20px}.sec{padding:84px 0}
 header{position:sticky;top:0;z-index:9;background:#fffffff2;backdrop-filter:blur(8px);border-bottom:1px solid #e3edf5}
-header .w{display:flex;align-items:center;justify-content:space-between;height:72px}
+header .w{display:flex;align-items:center;justify-content:space-between;min-height:72px;padding-top:6px;padding-bottom:6px}
 header img{height:54px;mix-blend-mode:multiply}
 nav{display:flex;gap:6px;align-items:center}nav a{text-decoration:none;font-weight:700;padding:8px 14px;border-radius:99px}
 nav a:hover,nav a.on{background:var(--sun);color:var(--or)}
@@ -48,7 +48,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}foo
 .rv{opacity:0;transform:translateY(24px);transition:.7s}.rv.in{opacity:1;transform:none}
 @media(max-width:820px){.hero .w,.split{grid-template-columns:1fr}#mb{display:block}
 .hero em{color:var(--ink)}
-nav{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;flex-direction:column;padding:14px;border-bottom:1px solid #e3edf5}nav.open{display:flex}.sec{padding:56px 0}}
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:14px;border-bottom:1px solid #e3edf5}nav.open{display:flex}.sec{padding:56px 0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.rv{opacity:1;transform:none}}
 
 /* Real classroom and learning photography */
@@ -75,6 +75,35 @@ nav{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;flex-
 nav a{white-space:nowrap}
 @media(max-width:1000px){nav a{padding:8px 10px}}
 
-.logo img{display:block;height:54px;width:auto;mix-blend-mode:normal}
+
 .banner{background:#fff;padding:18px 0;border-bottom:1px solid #e3edf5}.banner .w{display:flex;justify-content:center}.banner img{display:block;width:100%;max-width:560px;height:auto}
 @media(max-width:820px){.banner{padding:12px 0}.banner img{max-width:360px}}
+
+/* logo lockup */
+.logo{display:flex;flex-direction:column;align-items:center;gap:2px}
+.logo img{display:block;height:46px;width:auto;mix-blend-mode:normal}
+.tagline{font:800 .68rem Nunito;color:var(--mu);letter-spacing:.03em;white-space:nowrap;line-height:1}
+/* blog */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.chip{font:800 .9rem Nunito;border:2px solid #d5e3ee;background:#fff;color:var(--ink);border-radius:99px;padding:7px 16px;cursor:pointer}
+.chip.on{background:var(--or);border-color:var(--or);color:#fff}
+.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px}
+.post{display:flex;flex-direction:column;background:#fff;border-radius:24px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 8px 26px #14213d14}
+.post .cover{aspect-ratio:16/9;background:var(--sun);display:grid;place-items:center;overflow:hidden}
+.post .cover img{width:100%;height:100%;object-fit:cover;display:block}
+.post .cover img.fallback{width:80px;height:auto;object-fit:contain}
+.post .body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px}
+.post h3{font-size:1.2rem;line-height:1.25}.post p{color:var(--mu);margin:0}
+.meta{font:700 .85rem Nunito;color:var(--mu)}
+.article{max-width:760px;margin:auto}
+.article .hero-img{width:100%;border-radius:26px;display:block;margin:18px 0 26px;box-shadow:0 14px 40px #14213d26}
+.article h3{margin:28px 0 8px}.article p{margin:0 0 16px;font-size:1.08rem;line-height:1.7}.article ul{margin:0 0 16px;padding-left:22px;line-height:1.7;font-size:1.08rem}
+.back{display:inline-block;margin-bottom:10px;font-weight:800;color:var(--or);text-decoration:none}
+/* admin */
+.panel{background:#fff;border-radius:24px;padding:26px;box-shadow:0 8px 26px #14213d14;margin-bottom:26px}
+.panel h2{font-size:1.4rem;margin-bottom:6px}.hint{color:var(--mu);font-size:.92rem;margin:0 0 14px}
+.status{font-weight:800;margin-top:10px}.status.ok{color:#14803c}.status.err{color:#c0262d}
+.admin-list{display:grid;gap:10px;margin-top:12px}.admin-item{display:flex;gap:12px;align-items:center;justify-content:space-between;border:2px solid #e3edf5;border-radius:16px;padding:10px 14px}
+.admin-item button{font:800 .85rem Nunito;border:0;background:#fde8e8;color:#c0262d;border-radius:99px;padding:7px 14px;cursor:pointer}
+.preview{max-width:320px;border-radius:14px;display:none}.row{display:flex;gap:10px;align-items:center;font-weight:700}.row input{width:auto}
+@media(max-width:820px){.sec.w{padding-left:20px;padding-right:20px}}

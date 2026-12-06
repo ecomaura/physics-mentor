@@ -1,0 +1,32 @@
+[
+  {
+    "id": "jee-physics-numericals-habits",
+    "title": "5 habits that make JEE physics numericals easier",
+    "date": "2026-12-03",
+    "author": "Prabhakar Sir",
+    "category": "IIT JEE",
+    "excerpt": "Numericals feel hard when the setup is unclear. These five habits fix the setup before you touch a formula.",
+    "image": "images/blog/demo-jee-numericals.webp",
+    "content": "Most mistakes in JEE physics are made in the first minute, not in the algebra. A clean setup makes the rest of the problem feel routine.\n\n## 1. Draw before you calculate\nSketch the situation, mark every force or field, and choose a sign convention. A good diagram removes half of the confusion.\n\n## 2. Write what is given and what is asked\nList the known quantities with units. It stops you from using a formula that does not fit the situation.\n\n## 3. Choose the principle first\nDecide whether energy, momentum or Newton's laws is the cleanest route. Then pick the formula.\n\n## 4. Solve symbolically\nKeep the algebra in symbols until the last step. You can check dimensions and special cases, and you make fewer arithmetic slips.\n\n## 5. Review every wrong answer\nKeep an error log with the reason for each mistake: concept, setup or calculation. Patterns show up within two weeks.\n\nPractise a small number of problems each day, and review them properly. That beats a long session of rushed questions."
+  },
+  {
+    "id": "why-ncert-matters-for-neet-physics",
+    "title": "Why NCERT still matters for NEET physics",
+    "date": "2026-11-26",
+    "author": "Prabhakar Sir",
+    "category": "NEET",
+    "excerpt": "Strong NCERT fundamentals are the base for every NEET physics question. Here is how to use the book well.",
+    "image": "images/blog/demo-neet-ncert.webp",
+    "content": "NEET physics rewards clear fundamentals and steady practice. The NCERT textbook is the best place to build both.\n\n## Read for concepts, not for pages\nAfter each chapter, close the book and explain the main ideas in your own words. If you cannot, read that part again.\n\n## Do the in-text examples and exercises\nThey show the level and style of thinking the exam expects. Solve them without looking at the solutions first.\n\n## Connect formulas to meaning\nKnow what each symbol stands for, its unit and when the formula applies. Then numerical questions become quick.\n\n## Add exam-pattern practice\nOnce a chapter is clear, practise timed multiple-choice questions from that chapter and review each mistake.\n\nA regular routine of reading, solving and revising works better than last-minute cramming."
+  },
+  {
+    "id": "six-week-cbse-physics-revision-plan",
+    "title": "A simple 6-week plan for CBSE board physics revision",
+    "date": "2026-11-18",
+    "author": "Prabhakar Sir",
+    "category": "Board Exams",
+    "excerpt": "A week-by-week structure to revise the full syllabus, practise papers and walk into the exam calm.",
+    "image": "images/blog/demo-board-revision.webp",
+    "content": "Revision works best with a plan you can actually follow. Adjust this outline to the time you have.\n\n## Weeks 1 and 2: fundamentals\nRevise the chapters you find hardest first. Make a one-page summary of formulas and definitions for each chapter.\n\n## Weeks 3 and 4: problems\nSolve numericals and derivations by topic. Practise diagrams, as they carry easy marks.\n\n## Week 5: full papers\nAttempt previous-year and sample papers in exam conditions, on time. Check your answers against the marking scheme.\n\n## Week 6: polish\nRevise your error log and summary sheets, and rest properly before the exam.\n\n- Study in focused blocks with short breaks.\n- Sleep well in the last week.\n- Ask your teacher about any doubt right away."
+  }
+]

@@ -9,8 +9,6 @@ $('#enq')?.addEventListener('submit',e=>{e.preventDefault();const f=new FormData
 const m=`Name: ${f.get('n')}\nPhone: ${f.get('p')}\nEmail: ${f.get('e')}\nClass: ${f.get('c')}\nSchool: ${f.get('sc')||'-'}\nExam: ${f.get('x')}\nMessage: ${f.get('m')}`;
 $('#ok').textContent='Thanks '+f.get('n')+'! Opening WhatsApp so you can send your enquiry.';
 window.open('https://wa.me/918452867618?text='+encodeURIComponent(m),'_blank')});
-// gallery: reads images/gallery.json (list of file names); falls back to placeholders
-const g=$('#gal');if(g){fetch('images/gallery.json').then(r=>r.json()).then(l=>{if(!l.length)throw 0;g.innerHTML=l.map(n=>`<div class="ph"><img src="images/${n}" alt="Physics Mentor – ${n.replace(/\.[^.]+$/,'')}" loading="lazy"></div>`).join('')}).catch(()=>{})}
-// lightbox: gallery images and any img.zoom (results page)
-if(g||$('img.zoom')){const lb=document.createElement('div');lb.id='lb';lb.innerHTML='<img alt="">';document.body.append(lb);
-lb.onclick=()=>lb.classList.remove('on');document.addEventListener('click',e=>{if(e.target.tagName=='IMG'&&(e.target.closest('#gal')||e.target.classList.contains('zoom'))){$('img',lb).src=e.target.src;lb.classList.add('on')}})}
+// lightbox: any img.zoom (results page)
+if($('img.zoom')){const lb=document.createElement('div');lb.id='lb';lb.innerHTML='<img alt="">';document.body.append(lb);
+lb.onclick=()=>lb.classList.remove('on');document.addEventListener('click',e=>{if(e.target.tagName=='IMG'&&e.target.classList.contains('zoom')){$('img',lb).src=e.target.src;lb.classList.add('on')}})}
