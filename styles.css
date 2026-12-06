@@ -74,3 +74,7 @@ nav{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;flex-
 .band .card h3{color:#fff}
 nav a{white-space:nowrap}
 @media(max-width:1000px){nav a{padding:8px 10px}}
+
+.logo img{display:block;height:54px;width:auto;mix-blend-mode:normal}
+.banner{background:#fff;padding:18px 0;border-bottom:1px solid #e3edf5}.banner .w{display:flex;justify-content:center}.banner img{display:block;width:100%;max-width:560px;height:auto}
+@media(max-width:820px){.banner{padding:12px 0}.banner img{max-width:360px}}
