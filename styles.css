@@ -107,3 +107,11 @@ nav a{white-space:nowrap}
 .admin-item button{font:800 .85rem Nunito;border:0;background:#fde8e8;color:#c0262d;border-radius:99px;padding:7px 14px;cursor:pointer}
 .preview{max-width:320px;border-radius:14px;display:none}.row{display:flex;gap:10px;align-items:center;font-weight:700}.row input{width:auto}
 @media(max-width:820px){.sec.w{padding-left:20px;padding-right:20px}}
+
+.cred{text-align:center;margin-top:16px;display:flex;flex-direction:column;gap:2px;font-family:'Baloo 2',sans-serif}
+.cred b{font-size:1.25rem;color:var(--ink);font-weight:800}
+.cred span{font-size:.95rem;font-weight:800;letter-spacing:.06em;color:var(--or)}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:999;display:flex;align-items:center;gap:10px;background:#25d366;color:#fff;font-weight:800;text-decoration:none;padding:12px 20px 12px 14px;border-radius:99px;box-shadow:0 8px 24px #0003;transition:transform .2s}
+.wa-float:hover{transform:translateY(-2px)}
+.wa-float svg{width:28px;height:28px;fill:#fff;flex:none}
+@media(max-width:480px){.wa-float{right:12px;bottom:12px;padding:10px 16px 10px 12px;font-size:.92rem}}
